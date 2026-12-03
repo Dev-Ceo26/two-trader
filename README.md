@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Two Trader--Safe-By%20Default-0A84FF?style=for-the-badge" alt="Two Trader">
   <img src="https://img.shields.io/badge/Layer--1-Blockchain-FFD700?style=for-the-badge" alt="Layer 1">
-  <img src="https://shields.io" alt="Apache 2.0 License">
+  <img src="https://img.shields.io/badge/license-Apache%20License%202.0-blue" alt="Apache License 2.0">
   <a href="https://two-trader.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Faucet-tIMP-7B68EE?style=for-the-badge" alt="Faucet">
   </a>
