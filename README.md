@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/logo.png" alt="Two-Trader Logo" width="250">
+  <img src=".assets/icon.png" alt="Two-Trader Logo" width="250">
 </p>
 
 <h1 align="center">T2T Dex</h1>
