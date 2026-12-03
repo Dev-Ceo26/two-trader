@@ -1,21 +1,25 @@
-MIT License
 
-Copyright (c) 2026 Quantum Imperium Core Team
+Copyright 2026 [Dev-Ceo26 TEAM T2T]
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Licensed under the Apache License, Version 2.0 (the "License");
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+
+you may not use this file except in compliance with the License.
+
+
+You may obtain a copy of the License at
+
+
+apache.org
+
+3. **Badge nel `README.md`:** Aggiorna l'URL del badge shields.io da `License-MIT-green` a `License-Apache%202.0-blue`.
+4. **Compatibilità delle dipendenze:** Tutte le librerie che userai sul Raspberry Pi 5 per il prototipo (`tpm2-tss` BSD-2-Clause, `tpm2-pytss` BSD-2-Clause, `liboqs` MIT, OpenZeppelin MIT, Foundry MIT/Apache-2.0) sono pienamente compatibili con **Apache 2.0**. Fai attenzione solo a evitare dipendenze con licenza **GPL/AGPL** nel codice applicativo, che entrerebbero in conflitto.
+
+<FollowUp>
+Ora che abbiamo blindato anche la licenza e il quadro IP, da quale modulo del prototipo partiamo a scrivere il codice per il **Raspberry Pi 5 + TPM 2.0**?
+
+* **`guardian/`** — modulo Python che usa il chip Infineon TPM 2.0 per firmare e sigillare le chiavi senza esporle in RAM/disco
+* **`api_server.py` + `nonce_engine/`** — protezione dei token utente contro furti e replay attack
+* **`contracts/`** — registro on-chain dei Guardiani e verifica firme per la DAO
+</FollowUp>
